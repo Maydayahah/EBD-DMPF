@@ -1,0 +1,7 @@
+metric,EBD-DMPF_first_round,EBD-DMPF_subsequent_round,OkvsDmpf
+key_generation_ms,0.70,0.00,0.59
+upload_bytes,3488,160,13808
+upload_delay_ms,0.28,0.01,1.10
+server_evaluation_ms,0.37,0.37,0.39
+end_to_end_delay_ms,1.35,0.38,2.08
+downlink_bytes,512,512,512

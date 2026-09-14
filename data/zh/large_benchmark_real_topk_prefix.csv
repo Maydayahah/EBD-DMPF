@@ -1,0 +1,7 @@
+benchmark,数据库规模N,run文件,top-k,查询数,真实检索候选集前缀共享率,随机候选集前缀共享率,真实候选集相对随机倍数
+MSMARCO-v1-passage-full,8841823,rankzephyr-colbert-10000-sampled-100-msmarco-passage-train-judged.run,4,10000,0.2842,0.0755,3.76
+MSMARCO-v1-passage-full,8841823,rankzephyr-colbert-10000-sampled-100-msmarco-passage-train-judged.run,8,10000,0.3542,0.1151,3.08
+MSMARCO-v1-passage-full,8841823,rankzephyr-colbert-10000-sampled-100-msmarco-passage-train-judged.run,16,10000,0.3947,0.1557,2.53
+MSMARCO-v1-passage-full,8841823,rankzephyr-colbert-10000-sampled-100-msmarco-passage-train-judged.run,32,10000,0.431,0.1976,2.18
+MSMARCO-v1-passage-full,8841823,rankzephyr-colbert-10000-sampled-100-msmarco-passage-train-judged.run,64,10000,0.4636,0.2403,1.93
+MSMARCO-v1-passage-full,8841823,rankzephyr-colbert-10000-sampled-100-msmarco-passage-train-judged.run,100,10000,0.4784,0.2676,1.79

@@ -1,0 +1,16 @@
+config_id,N,t,Q,pattern,scheme,round_type,avg_server0_bytes,avg_server1_bytes,avg_total_downlink_bytes,std_total_downlink_bytes
+1,1024,4,1,random,EBD-DMPF,first,256,256,512,0.0
+1,1024,4,1,random,EBD-DMPF,subsequent,256,256,512,0.0
+1,1024,4,1,random,OkvsDmpf,first,256,256,512,0.0
+2,1024,16,5,clustered,EBD-DMPF,first,256,256,512,0.0
+2,1024,16,5,clustered,EBD-DMPF,subsequent,256,256,512,0.0
+2,1024,16,5,clustered,OkvsDmpf,first,256,256,512,0.0
+3,4096,16,10,adjacent,EBD-DMPF,first,256,256,512,0.0
+3,4096,16,10,adjacent,EBD-DMPF,subsequent,256,256,512,0.0
+3,4096,16,10,adjacent,OkvsDmpf,first,256,256,512,0.0
+4,16384,64,10,random,EBD-DMPF,first,256,256,512,0.0
+4,16384,64,10,random,EBD-DMPF,subsequent,256,256,512,0.0
+4,16384,64,10,random,OkvsDmpf,first,256,256,512,0.0
+5,16384,64,10,adjacent,EBD-DMPF,first,256,256,512,0.0
+5,16384,64,10,adjacent,EBD-DMPF,subsequent,256,256,512,0.0
+5,16384,64,10,adjacent,OkvsDmpf,first,256,256,512,0.0

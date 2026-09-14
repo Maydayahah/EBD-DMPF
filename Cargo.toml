@@ -1,0 +1,13 @@
+[package]
+name = "ebd-dmpf"
+version = "0.1.0"
+edition = "2021"
+description = "Usable Rust backend and experiment harness for EBD-DMPF"
+
+[lib]
+name = "ebd_dmpf"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ebd-dmpf"
+path = "src/main.rs"

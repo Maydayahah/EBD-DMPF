@@ -1,0 +1,6 @@
+rho,EBD_total_upload_bytes,EBD_amortized_upload_bytes,EBD_total_latency_ms,Okvs_total_upload_bytes,Okvs_amortized_upload_bytes,Okvs_total_latency_ms
+0.0,6528.0,326.4,1610.711,178240,8912,1690.896
+0.1,12851.2,642.56,1613.24,178240,8912,1690.896
+0.2,19174.4,958.72,1615.77,178240,8912,1690.896
+0.5,38144.0,1907.2,1623.358,178240,8912,1690.896
+1.0,69760.0,3488.0,1636.004,178240,8912,1690.896

@@ -1,0 +1,16 @@
+配置编号,数据库规模N,批量大小t,轮数Q,目标分布,方案,轮次类型,服务端0字节,服务端1字节,平均下行总字节,标准差
+1,1024,4,1,random,EBD-DMPF,first,256,256,512,0.0
+1,1024,4,1,random,EBD-DMPF,subsequent,256,256,512,0.0
+1,1024,4,1,random,OkvsDmpf,first,256,256,512,0.0
+2,1024,16,5,clustered,EBD-DMPF,first,256,256,512,0.0
+2,1024,16,5,clustered,EBD-DMPF,subsequent,256,256,512,0.0
+2,1024,16,5,clustered,OkvsDmpf,first,256,256,512,0.0
+3,4096,16,10,adjacent,EBD-DMPF,first,256,256,512,0.0
+3,4096,16,10,adjacent,EBD-DMPF,subsequent,256,256,512,0.0
+3,4096,16,10,adjacent,OkvsDmpf,first,256,256,512,0.0
+4,16384,64,10,random,EBD-DMPF,first,256,256,512,0.0
+4,16384,64,10,random,EBD-DMPF,subsequent,256,256,512,0.0
+4,16384,64,10,random,OkvsDmpf,first,256,256,512,0.0
+5,16384,64,10,adjacent,EBD-DMPF,first,256,256,512,0.0
+5,16384,64,10,adjacent,EBD-DMPF,subsequent,256,256,512,0.0
+5,16384,64,10,adjacent,OkvsDmpf,first,256,256,512,0.0

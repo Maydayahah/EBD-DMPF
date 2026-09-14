@@ -1,0 +1,7 @@
+t,pattern,prefix_share_rate,EBD-DMPF_upload_bytes,OkvsDmpf_upload_bytes,saving_ratio
+32,random,0.3307,7408,19600,2.65
+32,clustered,0.7214,5920,16720,2.82
+32,adjacent,0.8099,4896,13200,2.7
+64,random,0.3919,12064,36240,3.0
+64,clustered,0.7539,7680,28560,3.72
+64,adjacent,0.8229,5408,20400,3.77
